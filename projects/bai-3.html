@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Thực nghiệm các cấp độ Prompt với nhiệm vụ tổng hợp tài liệu, giải thích cơ chế và tạo câu hỏi ôn tập về phản ứng Barbier." name="description"/><title>Tổng quan về trí tuệ nhân tạo | Portfolio Nguyễn Đức Trung</title><link href="../styles.css" rel="stylesheet"/></head><body><div class="progress" id="progress"></div><header class="site-header"><a class="brand" href="../index.html"><span class="brand-avatar" aria-label="Avatar Nguyễn Đức Trung">NT</span><span>NGUYỄN ĐỨC TRUNG<small>PERSONAL PORTFOLIO</small></span></a><button aria-label="Mở menu" class="menu-toggle">☰</button><nav><a href="../index.html">Trang chủ</a><a href="../about.html">Giới thiệu</a><a class="active" href="../projects.html">Dự án</a><a href="../summary.html">Tổng kết</a></nav></header><main class="report-main"><div class="breadcrumb"><a href="../index.html">Trang chủ</a><span>/</span><a href="../projects.html">Dự án</a><span>/</span><span>Bài 03</span></div><section class="report-hero"><div class="section-kicker">PROJECT 03 · TỔNG QUAN VỀ TRÍ TUỆ NHÂN TẠO</div><h1>Xây dựng và đánh giá Prompt hiệu quả</h1><p>Thực nghiệm các cấp độ Prompt với nhiệm vụ tổng hợp tài liệu, giải thích cơ chế và tạo câu hỏi ôn tập về phản ứng Barbier.</p><div class="report-actions"><a class="button primary" download="" href="../assets/reports/pdf/bai-3.pdf">Tải báo cáo PDF <span>↓</span></a><a class="button ghost" download="" href="../assets/reports/bai-3.docx">Tải bản Word <span>↓</span></a><a class="button ghost" href="../projects.html">← Tất cả dự án</a></div><p class="report-file-note">Bản PDF được lưu kèm theo hồ sơ dự án, phục vụ công tác lưu trữ và đối chiếu kết quả đánh giá.</p></section><article class="document"><p>BÁO CÁO</p>
+<p>THỰC NGHIỆM XÂY DỰNG VÀ ĐÁNH GIÁ PROMPT HIỆU QUẢ TRONG HỌC TẬP BẰNG MÔ HÌNH NGÔN NGỮ LỚN</p>
+<h2>I. MỞ ĐẦU</h2>
+<h3>1. Mục tiêu</h3>
+<p>Sự phát triển của các mô hình ngôn ngữ lớn (Large Language Models – LLMs) đã mở ra nhiều khả năng ứng dụng trí tuệ nhân tạo trong học tập và nghiên cứu khoa học. Tuy nhiên, chất lượng câu trả lời của các mô hình này phụ thuộc đáng kể vào cách người dùng xây dựng câu lệnh (prompt).</p>
+<p>Báo cáo được thực hiện nhằm tìm hiểu ảnh hưởng của cấu trúc prompt đến chất lượng kết quả do AI tạo ra, từ đó phát triển kỹ năng sử dụng AI hiệu quả trong học tập, đặc biệt đối với các nhiệm vụ liên quan đến nghiên cứu khoa học.</p>
+<h3>2. Đối tượng và phạm vi thực nghiệm</h3>
+<p>Công cụ AI: ChatGPT.</p>
+<p>Chủ đề thực nghiệm: Phản ứng Barbier trong môi trường nước.</p>
+<p>Tài liệu học thuật tham khảo: Dam, Fristrup và Madsen (2008), Combined Experimental and Theoretical Mechanistic Investigation of the Barbier Allylation in Aqueous Media.</p>
+<p>Các tác vụ: Tóm tắt tài liệu học thuật, giải thích khái niệm phức tạp và tạo câu hỏi ôn tập.</p>
+<p>Với mỗi tác vụ, ba cấp độ prompt được xây dựng: cơ bản, cải tiến và nâng cao. Tổng cộng có 9 prompt được sử dụng để so sánh.</p>
+<h2>II. THIẾT KẾ VÀ THỰC NGHIỆM CÁC PROMPT</h2>
+<h3>1. Tác vụ 1: Tóm tắt tài liệu học thuật</h3>
+<p>Tài liệu được lựa chọn nghiên cứu phản ứng allylation kiểu Barbier của các aldehyde với allylbromide trong sự có mặt của các kim loại Zn, In, Sn, Sb, Bi và Mg.</p>
+<h3>Prompt 1 – Cơ bản:</h3>
+<blockquote>"Tóm tắt bài báo khoa học về cơ chế phản ứng Barbier trong môi trường nước của Dam, Fristrup và Madsen (2008)."</blockquote>
+<h3>Prompt 2 – Cải tiến:</h3>
+<blockquote>"Đọc và tóm tắt bài báo 'Combined Experimental and Theoretical Mechanistic Investigation of the Barbier Allylation in Aqueous Media' (Dam, Fristrup và Madsen, 2008).</blockquote>
+<p>Trình bày kết quả theo các nội dung:</p>
+<p>Mục tiêu nghiên cứu.</p>
+<p>Phương pháp thực nghiệm và tính toán.</p>
+<p>Các kết quả chính.</p>
+<p>Cơ chế phản ứng được đề xuất.</p>
+<p>Kết luận và ý nghĩa nghiên cứu.</p>
+<p>Sử dụng ngôn ngữ khoa học, trình bày rõ ràng, súc tích và không bỏ qua các kết quả quan trọng."</p>
+<h3>Prompt 3 – Nâng cao:</h3>
+<blockquote>"Bạn là một nhà nghiên cứu chuyên ngành Hóa học hữu cơ và hóa học cơ kim. Hãy đóng vai trò trợ lý nghiên cứu khoa học, thực hiện việc phân tích và tổng hợp bài báo 'Combined Experimental and Theoretical Mechanistic Investigation of the Barbier Allylation in Aqueous Media' của Dam, Fristrup và Madsen (2008).”</blockquote>
+<p>Yêu cầu:</p>
+<p>Xác định vấn đề khoa học và mục tiêu nghiên cứu.</p>
+<p>Phân tích phương pháp nghiên cứu, bao gồm thí nghiệm cạnh tranh, phân tích Hammett, hiệu ứng đồng vị động học và tính toán DFT.</p>
+<p>So sánh kết quả thu được đối với Zn, In, Sn, Sb, Bi và Mg.</p>
+<p>Làm rõ sự khác biệt giữa cơ chế thông qua hợp chất cơ kim và cơ chế liên quan đến gốc anion của benzaldehyde.</p>
+<p>Đánh giá ý nghĩa của nghiên cứu đối với việc hiểu cơ chế phản ứng Barbier.</p>
+<p>Trình bày kết quả dưới dạng bảng gồm: Nội dung nghiên cứu, phương pháp, kết quả và ý nghĩa.</p>
+<p>Hãy đưa ra các bước phân tích chính và giải thích cơ sở của những kết luận quan trọng. Phân biệt rõ dữ liệu thực nghiệm, kết quả tính toán và diễn giải cơ chế của tác giả. Không tự suy diễn những thông tin không có trong tài liệu gốc. Nếu chỉ có phần tóm tắt bài báo, phải nêu rõ giới hạn của dữ liệu."</p><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-04.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-04.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-05.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-05.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-06.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-06.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-07.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-07.png"/></a></figure>
+<h3>2. Tác vụ 2: Giải thích một khái niệm phức tạp</h3>
+<p>Khái niệm được lựa chọn là cơ chế phản ứng Barbier trong môi trường nước, đặc biệt là sự khác biệt giữa cơ chế sử dụng các kim loại khác nhau.</p>
+<h3>Prompt 4 – Cơ bản:</h3>
+<blockquote>"Giải thích cơ chế phản ứng Barbier trong môi trường nước và vai trò của kim loại trong phản ứng."</blockquote>
+<h3>Prompt 5 – Cải tiến:</h3>
+<blockquote>"Giải thích cơ chế phản ứng Barbier trong môi trường nước ở mức độ sinh viên đại học chuyên ngành Hóa học.</blockquote>
+<p>Trình bày theo các nội dung:</p>
+<p>Khái niệm và bản chất phản ứng Barbier.</p>
+<p>Vai trò của allylbromide và kim loại.</p>
+<p>Quá trình hình thành liên kết carbon–carbon.</p>
+<p>Vai trò của môi trường nước.</p>
+<p>So sánh phản ứng Barbier với phản ứng Grignard.</p>
+<p>Sử dụng sơ đồ phản ứng minh họa bằng ký hiệu hóa học và giải thích thuật ngữ chuyên ngành. Cuối cùng, đưa ra một ví dụ cụ thể."</p>
+<h3>Prompt 6 – Nâng cao:</h3>
+<blockquote>"Bạn là giảng viên Hóa học hữu cơ chuyên nghiên cứu cơ chế phản ứng cơ kim. Hãy xây dựng một bài giảng chuyên sâu về cơ chế allylation kiểu Barbier trong môi trường nước.</blockquote>
+<p>Đối tượng: Sinh viên chuyên ngành Hóa học đã có kiến thức nền tảng về hóa học hữu cơ và hóa học cơ kim.</p>
+<p>Triển khai theo trình tự:</p>
+<p>Giải thích bản chất của phản ứng Barbier và phản ứng allylation.</p>
+<p>Phân tích vai trò của kim loại trong quá trình hoạt hóa allylbromide.</p>
+<p>Giải thích quá trình tạo liên kết C–C và sản phẩm alcohol tương ứng.</p>
+<p>Phân tích sự khác biệt giữa các kim loại Zn, In, Sn, Sb, Bi và Mg.</p>
+<p>Giải thích kết quả nghiên cứu về hiệu ứng đồng vị động học và phân tích Hammett.</p>
+<p>So sánh hai hướng cơ chế được đề xuất: hình thành hợp chất cơ kim trung gian và tạo gốc anion của benzaldehyde.</p>
+<p>So sánh với phản ứng Grignard truyền thống.</p>
+<p>Ví dụ minh họa: Sử dụng phản ứng giữa benzaldehyde và allylbromide để tạo homoallylic alcohol.</p>
+<p>Hãy giải thích theo từng bước, sử dụng phương trình hóa học khi phù hợp. Phân biệt kiến thức cơ bản đã được xác lập với các giả thuyết cơ chế. Kết thúc bằng bảng tổng hợp các điểm quan trọng và ba câu hỏi kiểm tra mức độ hiểu bài."</p><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-08.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-08.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-09.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-09.png"/></a></figure>
+<h3>3. Tác vụ 3: Tạo bộ câu hỏi ôn tập</h3>
+<h3>Prompt 7 – Cơ bản:</h3>
+<p>"Tạo 10 câu hỏi ôn tập về phản ứng Barbier trong môi trường nước."</p>
+<h3>Prompt 8 – Cải tiến:</h3>
+<blockquote>"Hãy tạo bộ 10 câu hỏi ôn tập về phản ứng Barbier trong môi trường nước dành cho sinh viên chuyên ngành Hóa học.</blockquote>
+<p>Phân chia thành ba mức độ:</p>
+<p>Nhận biết: 3 câu.</p>
+<p>Thông hiểu: 4 câu.</p>
+<p>Vận dụng: 3 câu.</p>
+<p>Nội dung câu hỏi cần bao quát:</p>
+<p>Khái niệm phản ứng Barbier.</p>
+<p>Vai trò của kim loại.</p>
+<p>Cơ chế hình thành liên kết C–C.</p>
+<p>So sánh với phản ứng Grignard.</p>
+<p>Ý nghĩa của việc thực hiện phản ứng trong môi trường nước.</p>
+<p>Sử dụng kết hợp câu hỏi trắc nghiệm và tự luận. Cung cấp đáp án và giải thích ngắn gọn ở cuối."</p><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-10.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-10.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-11.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-11.png"/></a></figure>
+<h3>Prompt 9 – Nâng cao:</h3>
+<blockquote>"Bạn là giảng viên đại học chuyên ngành Hóa học hữu cơ, có kinh nghiệm xây dựng đề kiểm tra và đánh giá năng lực sinh viên.</blockquote>
+<p>Hãy thiết kế một bộ câu hỏi ôn tập gồm 10 câu về phản ứng Barbier trong môi trường nước, dựa trên kiến thức hóa học hữu cơ và nghiên cứu của Dam, Fristrup và Madsen (2008).</p><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-01.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-01.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-02.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-02.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-03.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-03.png"/></a></figure>
+<p>Yêu cầu:</p>
+<h3>2 câu nhận biết kiến thức cơ bản.</h3>
+<h3>3 câu giải thích cơ chế phản ứng.</h3>
+<h3>2 câu phân tích và so sánh vai trò của các kim loại.</h3>
+<h3>2 câu vận dụng kết quả nghiên cứu thực nghiệm.</h3>
+<h3>1 câu đánh giá và phản biện giả thuyết cơ chế.</h3>
+<p>Sử dụng kết hợp câu hỏi trắc nghiệm, tự luận và câu hỏi phân tích dữ liệu.</p>
+<p>Ví dụ định hướng câu hỏi: Trong nghiên cứu năm 2008, các kim loại Zn, In, Sn, Sb và Bi cho hiệu ứng đồng vị động học thứ cấp nghịch, trong khi Mg cho hiệu ứng đồng vị động học thứ cấp thuận. Hãy yêu cầu người học giải thích ý nghĩa của sự khác biệt này.</p>
+<p>Với mỗi câu hỏi, cung cấp:</p>
+<p>Đáp án chính xác.</p>
+<p>Giải thích cơ sở khoa học.</p>
+<p>Mức độ khó.</p>
+<p>Kiến thức cần vận dụng.</p>
+<p>Đảm bảo câu hỏi có tính phân hóa, không trùng lặp nội dung và không đưa ra dữ kiện khoa học không có căn cứ."</p><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-12.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-12.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-13.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-13.png"/></a></figure><figure class="report-inline-figure"><a href="../assets/images/bai-3/image-14.png" rel="noopener" target="_blank"><img alt="Hình minh chứng trong báo cáo bài 3" loading="lazy" src="../assets/images/bai-3/image-14.png"/></a></figure>
+<h2>III. KẾT QUẢ VÀ SO SÁNH</h2>
+<h3>1. Kết quả so sánh các cấp độ prompt</h3>
+<p>Bảng dưới đây tổng hợp những đặc điểm đầu ra cần quan sát khi thử nghiệm 9 prompt trên ChatGPT.</p>
+<div class="table-wrap"><table><tr><th>Tác vụ</th><th>Prompt</th><th>Đặc điểm kết quả đầu ra</th><th>Đánh giá</th></tr><tr><td>Tóm tắt</td><td>Cơ bản</td><td>Tóm tắt khái quát, tập trung vào mục tiêu và kết luận chính; ít phân tích phương pháp.</td><td>Dễ sử dụng nhưng thiếu chiều sâu.</td></tr><tr><td>Tóm tắt</td><td>Cải tiến</td><td>Nội dung được chia thành các phần rõ ràng, có thông tin về phương pháp và kết quả.</td><td>Đầy đủ và dễ theo dõi hơn.</td></tr><tr><td>Tóm tắt</td><td>Nâng cao</td><td>Có định hướng phân tích, so sánh các kim loại, phân biệt dữ liệu thực nghiệm và diễn giải cơ chế.</td><td>Phù hợp nghiên cứu học thuật.</td></tr><tr><td>Giải thích</td><td>Cơ bản</td><td>Giải thích khái niệm tổng quát, chưa đi sâu vào các bước cơ chế.</td><td>Phù hợp tìm hiểu ban đầu.</td></tr><tr><td>Giải thích</td><td>Cải tiến</td><td>Có trình tự giải thích, thuật ngữ chuyên ngành và ví dụ minh họa.</td><td>Dễ hiểu và có hệ thống.</td></tr><tr><td>Giải thích</td><td>Nâng cao</td><td>Hướng tới phân tích cơ chế, so sánh các kim loại và liên hệ dữ liệu nghiên cứu.</td><td>Có tính chuyên sâu cao.</td></tr><tr><td>Ôn tập</td><td>Cơ bản</td><td>Tạo danh sách câu hỏi tương đối tổng quát, chưa phân hóa độ khó.</td><td>Hạn chế về cấu trúc.</td></tr><tr><td>Ôn tập</td><td>Cải tiến</td><td>Có phân loại câu hỏi</td><td></td></tr></table></div></article><nav aria-label="Điều hướng giữa các báo cáo" class="report-sequence"><a class="sequence-link prev" href="bai-2.html">← Bài trước</a><a class="sequence-index" href="../projects.html">BÀI 03 / 06</a><a class="sequence-link next" href="bai-4.html">Bài tiếp theo →</a></nav></main><footer class="footer"><span>© 2026 Nguyễn Đức Trung</span><span>Digital Learning Portfolio</span></footer><script src="../script.js"></script></body></html>
